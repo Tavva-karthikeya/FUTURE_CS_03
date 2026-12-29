@@ -1,8 +1,6 @@
-# FUTURE_CS_03 – API Security Risk Analysis Report 
+# FUTURE_CS_03 – API Security Risk Analysis Report (Task 3)
 
-(Task 3)
-
-- `API Security Risk Analysis Report (Task 3).pdf`: final report
+Future Interns Cyber Security Internship, Task 3
 
 Author: Tavva Karthikeya
 
@@ -37,7 +35,7 @@ JSONPlaceholder (`https://jsonplaceholder.typicode.com`), a public demo API buil
 Main findings: no authentication required, full personal records returned, any record readable by changing the ID (High); whole list in one request, no input validation, unencrypted HTTP accepted (Medium).
 
 ## Repository contents
-- `API_Security_Risk_Analysis_Report.pdf`: final report
+- `API Security Risk Analysis Report (Task 3).pdf`: final report
 - `01_…` to `12_…` screenshots: Postman requests and responses as evidence
 
 ## References
